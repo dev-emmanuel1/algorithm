@@ -1,0 +1,29 @@
+1. Start
+
+
+2. Set three counters:
+
+length = 0
+
+words = 1
+
+vowels = 0
+
+
+3. Read the sentence
+
+
+4. For each character in the sentence:
+
+Add 1 to length
+
+If the character is a space, add 1 to words
+
+If the character is a vowel (a, e, i, o, u), add 1 to vowels
+
+If the character is a point (.), stop
+
+5. Show the values of length, words, and vowels
+
+
+6. End
